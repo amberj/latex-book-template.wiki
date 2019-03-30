@@ -1,5 +1,3 @@
-#workbook #career #gedit3 
-
 # Introduction to a Career
 
 If you were anything like me, when you were a child, you yearned to be a care consultant. You dressed in care consultant costumes on Halloween. You asked for care consultant outfits for birthday gifts, and you asked the multicultural gift-giver of your choice, sometime around the winter solstice, to deliver care consultant action figures. Your parents humored you, realizing that you’ll grow out of this fantasy because, when you were growing up, *there was no such thing as a care consultant.* 
